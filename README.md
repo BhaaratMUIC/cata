@@ -7,7 +7,7 @@ Verifies and extends Taheri et al. (ICML 2026) on sequential 4D XOR tasks (Task 
 ## Setup
 
 1. Install PyTorch from https://pytorch.org.
-2. `pip install numpy pandas scikit-learn matplotlib`
+2. `pip install -r requirements.txt`
 
 ## Run (from the repo root)
 
